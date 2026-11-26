@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:0d1117,50:991b1b,100:ef4444&section=header&text=Anka%20%E2%80%94%20StuResSystem&fontSize=40&fontColor=ffffff&fontAlignY=38" width="100%" alt="Anka Header"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=120&color=0:0d1117,50:991b1b,100:ef4444&section=header&text=Anka%20%E2%80%94%20StuResSystem&fontSize=40&fontColor=ffffff&fontAlignY=50&animation=fadeIn" width="100%" alt="Anka Header"/>
 
 <a href="https://github.com/itsniranjannn/StuResSystem">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=21&duration=2800&pause=900&color=F87171&center=true&vCenter=true&width=680&lines=Student+Result+Analysis+%26+Ranking+System.;QR-verified+marksheets+%26+TU+grading+engine.;Early-warning+risk+score+%26+GPA+forecasting.;Built+for+schools%2C+colleges+%26+universities." alt="Typing animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=21&duration=2600&pause=800&color=F87171&center=true&vCenter=true&width=680&lines=Student+Result+Analysis+%26+Ranking+System.;QR-verified+marksheets+%26+TU+grading+engine.;Early-warning+risk+score+%26+GPA+forecasting.;Built+for+schools%2C+colleges+%26+universities." alt="Typing animation"/>
 </a>
 
 <br/>
